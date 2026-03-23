@@ -1,0 +1,53 @@
+# Source images (download/place images here when needed)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+*.svg
+
+# Processed output
+processed/
+
+# Bun / Node
+node_modules/
+*.tgz
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+rename-log.json
+
+# Build output
+out/
+dist/
+*.tsbuildinfo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+*.lcov
